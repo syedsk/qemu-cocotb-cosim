@@ -32,7 +32,7 @@ driver-directed RTL verification.
 | Component | Location | Notes |
 |-----------|----------|-------|
 | QEMU cosim PCIe device | [fork](https://github.com/syedsk/qemu) | Forwards config/MMIO as TLPs over ZMQ; GPL-2.0 |
-| cocotbext-pcie CosimPort | [fork](https://github.com/syedsk/cocotbext-pcie/tree/qemu-cosim) | Based on v0.2.14 (Corundum-compatible) |
+| cocotbext-pcie CosimPort | [fork](https://github.com/syedsk/cocotbext-pcie/tree/qemu_cosim_v0.2.14) | Based on v0.2.14 (Corundum-compatible) |
 | Corundum testbench | [fork](https://github.com/syedsk/corundum/tree/qemu_cosim) | `fpga/common/tb/mqnic_core_pcie_us_qemu_cosim/` |
 
 ### Prerequisites
